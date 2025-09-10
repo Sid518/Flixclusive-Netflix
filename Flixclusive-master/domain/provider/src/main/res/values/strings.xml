@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="already_added_repo_error">Repository has already been added!</string>
+    <string name="empty_repository_message">This repository has no providers</string>
+    <string name="failed_repository_fetch_message">Couldn\'t parse providers from the repository</string>
+    <string name="failed_to_fetch_data_message">Failed to fetch data:\n%1$s</string>
+    <string name="failed_to_fetch_media_id_message">Something went wrong fetching the media id: %1$s</string>
+    <string name="failed_to_fetch_season_message">Failed to fetch season %1$d</string>
+    <string name="failed_to_load_provider_on_api">"%1$s\'s API has crashed. Disabling it now…"</string>
+    <string name="fetching_episode_message">Fetching show episode…</string>
+    <string name="film_not_found">Film not found</string>
+    <string name="invalid_provider_file_msg_format">Invalid provider file detected for %1$s</string>
+    <string name="invalid_repo_link">Could not parse url link.</string>
+    <string name="invalid_repository">Repository does not have an `updater.json` file. Make sure the repository follows the providers repository template structure.</string>
+    <string name="invalid_repository_url">Repository URL is invalid</string>
+    <string name="invalid_watch_id_for_non_tmdb_film">Media did not came from TMDB but has no ID.</string>
+    <string name="no_available_providers">No available providers</string>
+    <string name="no_links_loaded_format_message">No links loaded from %1$s</string>
+    <string name="no_tmdb_id_found">No TMDB ID provided for this one</string>
+    <string name="no_watch_id_message">No watch ID has been found</string>
+    <string name="provider_already_exists">Provider with name %1$s already exists</string>
+    <string name="provider_api_not_found">Provider [%1$s] not found</string>
+    <string name="provider_file_not_found">Provider file not found for %1$s.</string>
+    <string name="provider_not_found_message">Provider is not available or has been removed</string>
+    <string name="repository_not_found_message">Repository does not exist or has been removed</string>
+
+    <string name="fetching_from_provider_format">Fetching from %1$s…</string>
+    <string name="extracting_from_provider_format">Extracting from %1$s…</string>
+    <string name="extracting_from_web_view_provider_format">Running WebView for %1$s…</string>
+
+    <!--  Provider test labels  -->
+    <string name="provider_test_stage_done">Done!</string>
+    <string name="provider_test_stage_idle">Testing has not started</string>
+    <string name="provider_test_stage_stage1">Testing API properties…</string>
+    <string name="provider_test_stage_stage2">Testing API methods…</string>
+
+    <string name="ptest_error_get_api">Failed to get provider API</string>
+    <string name="ptest_error_get_catalog_list">Failed to get catalog list</string>
+    <string name="ptest_error_get_search_filters">Failed to get search filters</string>
+    <string name="ptest_error_get_testable_film">Failed to get testable film</string>
+    <string name="ptest_error_method_get_catalog_items">Failed to load catalog item %1$s</string>
+    <string name="ptest_error_method_get_film_details">Failed to get detailed film for %1$s</string>
+    <string name="ptest_error_method_get_links">Failed to fetch links for %1$s</string>
+    <string name="ptest_error_not_implemented">This has not been implemented.</string>
+    <string name="ptest_get_api">Get provider API</string>
+    <string name="ptest_get_catalog_list">Get catalog list</string>
+    <string name="ptest_get_search_filters">Get search filters</string>
+    <string name="ptest_get_testable_film">Get testable film</string>
+    <string name="ptest_method_get_catalog_items">Load a catalog item</string>
+    <string name="ptest_method_get_film_details">Get film details</string>
+    <string name="ptest_method_get_links">Get links</string>
+    <string name="ptest_method_get_search_items">Search for items</string>
+    <string name="ptest_success_get_api">API has been loaded</string>
+    <string name="ptest_success_items_count_found">%1$d items found</string>
+    <string name="ptest_success_items_count_found_empty">Passed but no items found</string>
+</resources>
